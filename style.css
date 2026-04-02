@@ -1,0 +1,68 @@
+.introduction {
+    text-align: center;
+    margin-top: 100px;
+    width: auto;
+}
+
+.introduction p {
+    text-align: justify;
+    margin-top: 15px;
+    margin-left: 30%;
+    margin-right: 30%;
+    margin-bottom: 100px;
+    font-family: arial;
+}
+
+.introduction hr {
+    width: 30%;
+    margin: auto;
+}
+
+.carousel {
+    background-color: rgb(244, 250, 253);
+    padding: 30px;
+}
+
+.carousel-item img {
+    display: block;
+    width: 30%;
+    margin: auto;
+}
+
+.carousel-control-next {
+    margin-right: 30%;   
+}
+
+.carousel-control-prev {
+    margin-left: 30%;   
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    background-color: rgba(161, 190, 204, 0.9);
+    border-radius: 50%;
+}
+
+.carousel-control-prev-icon:hover,
+.carousel-control-next-icon:hover {
+    background-color: rgba(221, 228, 231, 0.9);
+}
+
+/* DELICACIES */
+
+.information h2 {
+    text-align: center;
+    margin-top: 100px;
+}
+
+.information hr {
+    width: 30%;
+    margin: auto;
+}
+
+.card img {
+    max-width: 500px;
+    max-height: 300px;
+    width: auto;
+    height: auto;
+}
